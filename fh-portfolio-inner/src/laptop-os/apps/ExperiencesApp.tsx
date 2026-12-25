@@ -81,11 +81,11 @@ const PERSONAL_PROJECTS: Experience[] = [
     icon: asset("Images/Expirences/fhgym.png"),
   },
   {
-    id: "fhmusic",
-    name: "FH Music",
-    url: "https://fhmusic.netlify.app",
-    host: "fhmusic.netlify.app",
-    icon: asset("Images/Expirences/fhmusic.svg"),
+    id: "fhradio",
+    name: "FH Radio",
+    url: "https://fh-radio.netlify.app",
+    host: "fh-radio.netlify.app",
+    icon: asset("Images/Expirences/fhradio.svg"),
   },
   {
     id: "fhsimplefood",
